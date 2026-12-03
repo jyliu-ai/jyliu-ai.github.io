@@ -97,7 +97,7 @@
 <div id="home" class="container">
   <div class="row">
     <div class="col-md-1 col-md-offset-1">
-      <img id="photo" class="img-rounded" style="margin-top:25px" src="./pictures/Jia-Yu-Liu.jpg" width="150px">
+      <img id="photo" class="img-rounded" style="margin-top:25px; height:auto;" src="./pictures/Jia-Yu-Liu.jpg" alt="Jiayu Liu" width="150">
     </div>
 
     <div class="col-md-8 col-md-offset-1">
@@ -143,7 +143,7 @@
       <a href="https://www.stats.ox.ac.uk/~teh/index.html" target="_blank" rel="noopener"><strong>Yee Whye Teh</strong></a>'s group at the University of Oxford.
     I received my Bachelor degree in Applied Mathematics from USTC in July, 2020.
     <br><br>
-    My research goal is to endow machines with human-like abilities &mdash; such as <strong><u>knowledge learning and reasoning</u></strong>, <strong><u>latent reasoning</u></strong>, and <strong><u>self-evolving</u></strong> &mdash; to resolve real-world problems. I am also interested in the application of AI to specific domains, especially <strong><u>AI4Math</u></strong>: how to make AI collaborate better with mathematicians and assist in mathematical theorem proving.
+    My research goal is to endow machines with human-like abilities &mdash; such as <strong><u>knowledge learning and reasoning</u></strong>, <strong><u>latent reasoning</u></strong>, and <strong><u>diffusion language model</u></strong> &mdash; to resolve real-world problems. I am also interested in the application of AI to specific domains, especially <strong><u>AI4Math</u></strong>: how to make AI collaborate better with mathematicians and assist in mathematical theorem proving.
   </p>
 </div>
 
@@ -159,7 +159,7 @@
 </div>
 
 <div class="container">
-  <h3 id="publications">Selected Publications & Preprints</h3>
+  <h3 id="publications">Selected Publications</h3>
   <p style="font-size: 15.0pt"><a href="https://scholar.google.com/citations?hl=zh-CN&user=mg_-T68AAAAJ" target="_blank" rel="noopener">[Google Scholar]</a> </p>
   <hr style="border:0; background-color:black; height:1px;" size=0>
   <p style="font-size: 12.0pt">( <strong><big>*</big></strong>, <strong>Corresponding author</strong>; &nbsp;<sup>&dagger;</sup>, <strong>Equal contribution</strong> ) </p>
@@ -167,6 +167,17 @@
   <!-- Manling-Li style: each paper = a teaser box (left) + details (right).
        To use a real teaser image, replace the text inside <div class="pub-thumb"> with
        <img src="./pictures/pub/your-image.png">  -->
+
+  <div class="pub-item">
+    <div class="pub-thumb"><img src="./files/pictures/Seq-Drifting-2026.png" alt="Figure 2: Overview of the Seq-Drifting framework"></div>
+    <div class="pub-detail">
+      <span class="pub-title">One-Step Text Generation by Seq-Drifting</span><br>
+      <span class="me">Jiayu Liu</span>, Ruizhi Zhao, Tianyun Ji, Yee Whye Teh, Zhenya Huang, Ning Miao*.<br>
+      <span class="pub-venue">arXiv preprint</span>, 2026.
+      [<a href="./files/papers/Seq-Drifting-2026.pdf" target="_blank" rel="noopener">PDF</a>]
+      [<a href="https://github.com/jyliu-ai/Seq-Drifting" target="_blank" rel="noopener">Code</a>]
+    </div>
+  </div>
 
   <div class="pub-item">
     <div class="pub-thumb"><img src="./files/pictures/Marcos-2026.png"></div>
@@ -183,8 +194,9 @@
     <div class="pub-thumb"><img src="./files/pictures/Unicog-2026.png"></div>
     <div class="pub-detail">
       <span class="pub-title">UniCog: Uncovering Cognitive Abilities of LLMs through Latent Mind Space Analysis</span><br>
-      <span class="me">Jiayu Liu</span><sup>&dagger;</sup>, Yinhe Long<sup>&dagger;</sup>, Zhenya Huang, Enhong Chen.<br>
-      <span class="pub-venue">arXiv preprint</span>, 2026.      [<a href="./files/papers/Unicog-2026.pdf" target="_blank" rel="noopener">PDF</a>]
+      <span class="me">Jiayu Liu</span>, Yinhe Long, Zhenya Huang.<br>
+      <span class="pub-venue">AAAI'2027</span>, accepted.
+      [<a href="./files/papers/Unicog-2026.pdf" target="_blank" rel="noopener">PDF</a>]
       [<a href="https://github.com/milksalute/unicog" target="_blank" rel="noopener">Code</a>]
     </div>
   </div>
@@ -194,7 +206,7 @@
     <div class="pub-detail">
       <span class="pub-title">Verifying Large Language Models' Reasoning Paths via Correlation Matrix Rank</span><br>
       <span class="me">Jiayu Liu</span>, Wei Dai, Zhenya Huang, Ning Miao, Enhong Chen.<br>
-      <span class="pub-venue">arXiv preprint</span>, 2026.
+      <span class="pub-venue">SCIENCE CHINA Information Sciences (SCIS)</span>, 2026, accepted.
       [<a href="./files/papers/Selfindicator-2026.pdf" target="_blank" rel="noopener">PDF</a>]
       [<a href="https://github.com/Ljyustc/Self-Indicator" target="_blank" rel="noopener">Code</a>]
     </div>
@@ -204,7 +216,7 @@
     <div class="pub-thumb"><img src="./files/pictures/XuanYang-ICML2026.png"></div>
     <div class="pub-detail">
       <span class="pub-title">Step-Level Sparse Autoencoder for Reasoning Process Interpretation</span><br>
-      Xuan Yang<sup>&dagger;</sup>, <span class="me">Jiayu Liu</span><sup>&dagger;</sup>, Yuhang Lai, Hao Xu, Zhenya Huang, Ning Miao.<br>
+      Xuan Yang<sup>&dagger;</sup>, <span class="me">Jiayu Liu</span><sup>&dagger;</sup>, Yuhang Lai<sup>&dagger;</sup>, Hao Xu, Zhenya Huang, Ning Miao.<br>
       <span class="pub-venue">ICML'2026</span>, PMLR 306, Seoul, South Korea, 2026.      [<a href="./files/papers/XuanYang-ICML2026.pdf" target="_blank" rel="noopener">PDF</a>]
       [<a href="https://github.com/Miaow-Lab/SSAE" target="_blank" rel="noopener">Code</a>]
     </div>
